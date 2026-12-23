@@ -10,6 +10,8 @@ GLOBAL STYLES
 body {
         margin:0;
         background-color: black;
+        font-family: "Inter", sans-serif;
+        font-weight:400;
 }
 
 
@@ -23,6 +25,7 @@ LAYOUT
         gap:12px;
         align-items:center;
         margin-top:24px;
+        font-weight:600;
 }
 
 .container {
@@ -43,6 +46,7 @@ TYPOGRAPHY
 h1 {
         margin:0;
         color: hsl(0, 0%, 100%);
+        font-weight:700;
 }
 
 .location {
@@ -53,12 +57,16 @@ h1 {
         color:hsl(0, 0%, 20%);
 }
 
+
+
 /*============================================
 IMAGES
 =====================================================*/
 
 img {
     border-radius:50%;
+    Width: 88px;
+    Height: 88px;
 }
 
 
