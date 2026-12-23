@@ -1,0 +1,63 @@
+
+/*==============================
+GLOBAL STYLES
+===============================*/
+
+*{
+    box-sizing:border-box;
+}
+
+body {
+        margin:0;
+        background-color: black;
+}
+
+
+/*==============================
+LAYOUT
+====================================*/
+
+.social-links {
+        display:flex;
+        flex-direction: column;
+        gap:12px;
+        align-items:center;
+        margin-top:24px;
+}
+
+.container {
+        margin: 0 auto;
+}
+
+/*====================================
+TYPOGRAPHY
+=========================================*/
+
+h1, p  {
+        margin:0;
+        color: hsl(0, 0%, 100%);
+}
+
+.location {
+        color:yellow;
+}
+
+/*============================================
+IMAGES
+=====================================================*/
+
+img {
+    border-radius:50%;
+}
+
+
+
+/*================================================
+RESPONSIVE DESIGN
+=====================================================*/
+
+@media(max-width: 375px){
+    body{
+        padding:20px;
+    }
+}
